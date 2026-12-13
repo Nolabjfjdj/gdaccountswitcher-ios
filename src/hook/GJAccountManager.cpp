@@ -6,8 +6,8 @@
 using namespace geode::prelude;
 
 class $modify(AWGJAccountManager, GJAccountManager) {
-    void onLoginAccountCompleted(std::string response, std::string tag) {
+    void onLoginAccountCompleted(gd::string response, gd::string tag) {
         GJAccountManager::onLoginAccountCompleted(response, tag);
-        account::handleLoginResponse(std::move(response));
+        account::handleLoginResponse(std::string(response.c_str()));
     }
 };
