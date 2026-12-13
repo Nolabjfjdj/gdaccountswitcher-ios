@@ -1,38 +1,38 @@
 {
-	"geode": "6.0.0-beta.1",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "arcticwoof.account_switcher",
-	"name": "Account Switcher",
-	"version": "v1.0.5",
-	"developer": "ArcticWoof",
-	"description": "Switch between your GD accounts",
-	"links": {
-        "source": "https://github.com/DumbCaveSpider/GDAccountSwitcher",
-        "homepage": "https://arcticwoof.xyz/",
-        "community": "https://discord.gg/invite/gXcppxTNxC"
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "arcticwoof.account_switcher",
+  "name": "Account Switcher",
+  "version": "v1.0.5",
+  "developer": "ArcticWoof",
+  "description": "Switch between your GD accounts",
+  "links": {
+    "source": "https://github.com/DumbCaveSpider/GDAccountSwitcher",
+    "homepage": "https://arcticwoof.xyz/",
+    "community": "https://discord.gg/invite/gXcppxTNxC"
+  },
+  "tags": [
+    "online",
+    "enhancement"
+  ],
+  "dependencies": {},
+  "settings": {
+    "skip-backup": {
+      "type": "bool",
+      "name": "Skip Backup",
+      "description": "Don't back up your current account to the cloud before switching. <cr>Any unsaved progress on this device will be lost!</c>",
+      "default": false
     },
-	"tags": [
-		"online",
-		"enhancement"
-	], 
-	"dependencies": {},
-	"settings": {
-		"skip-backup": {
-			"type": "bool",
-			"name": "Skip Backup",
-			"description": "Don't back up your current account to the cloud before switching. <cr>Any unsaved progress on this device will be lost!</c>",
-			"default": false
-		},
-		"skip-load-data": {
-			"type": "bool",
-			"name": "Skip Load Data",
-			"description": "Don't load the selected account's cloud data after switching. You can still load it manually from the account menu.",
-			"default": false
-		}
-	}
+    "skip-load-data": {
+      "type": "bool",
+      "name": "Skip Load Data",
+      "description": "Don't load the selected account's cloud data after switching. You can still load it manually from the account menu.",
+      "default": false
+    }
+  }
 }
