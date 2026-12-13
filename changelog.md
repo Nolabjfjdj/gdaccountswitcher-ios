@@ -1,8 +1,9 @@
 ## v1.0.5
 
-- Bump to Geode v6
+- Updated Geode compatibility to 6.1.0
+- Enabled the iOS build in GitHub Actions
 - Switching accounts now loads your cloud data automatically
-- Accounts now backups to cloud before switching
+- Accounts now back up to the cloud before switching
 - Added "Skip Backup" and "Skip Load Data" settings to the mod settings popup
 
 ## v1.0.4
