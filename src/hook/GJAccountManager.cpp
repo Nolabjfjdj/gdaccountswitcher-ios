@@ -1,15 +1,16 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/GJAccountManager.hpp>
 
-#include <string>
-
 #include "../AccountSwitch.hpp"
 
 using namespace geode::prelude;
 
 class $modify(AWGJAccountManager, GJAccountManager) {
-    void onLoginAccountCompleted(std::string response, std::string tag) {
-        GJAccountManager::onLoginAccountCompleted(response, tag);
-        account::handleLoginResponse(response);
+    void handleIt(bool success, std::string response, std::string tag, GJHttpType type) {
+        GJAccountManager::handleIt(success, response, tag, type);
+
+        if (tag == "login_account") {
+            account::handleLoginResponse(std::move(response));
+        }
     }
 };
